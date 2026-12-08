@@ -108,13 +108,14 @@ function connect_laptop()
 
 function clang()
 {
-	clang-format -i $(git ls-files | grep -E "\.[ch]$") 
+    git add -A
+	clang-format -i $(git ls-files | grep -E "\.[ch]$")
 }
 
 function push()
 {
 	clang
-	git add -A && git commit && git push
+	git add -A git commit && git push
 }
 
 tag()
