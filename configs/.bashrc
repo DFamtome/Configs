@@ -30,13 +30,18 @@ fi
 # Config perso
 alias loop='~/.config/shell/loop.sh'
 alias c_builder='~/.config/shell/c_builder.sh'
-alias vim='nvim'
 
+
+# Utils
+alias bat='batcat'
+alias vim='nvim'
 alias ls='ls -l --color=auto'
 alias l='ls -la --color=auto'
 alias grep='grep --color'
 alias mnt='udisksctl mount -b'
 alias umnt='udisksctl unmount -b'
+eval $(thefuck --alias)
+alias f='fuck --yeah'
 
 alias reboot='systemctl reboot'
 alias poweroff='systemctl poweroff'
